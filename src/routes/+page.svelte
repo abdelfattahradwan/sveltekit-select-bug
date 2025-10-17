@@ -22,6 +22,7 @@
 		<input
 			id="opacity-input"
 			{...testForm.fields.opacity.as('number')}
+			defaultValue={formDefaults.opacity}
 			value={formDefaults.opacity}
 		/>
 		<p>Your favourite colour is {testForm.fields.colour.value() ?? 'N/A'}</p>
